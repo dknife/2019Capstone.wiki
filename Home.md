@@ -5,3 +5,6 @@
 --------------------------------
 
 [논문양식](https://github.com/dknife/2019Capstone/raw/master/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%96%91%EC%8B%9D/%EA%B2%8C%EC%9E%84%EA%B3%B5%ED%95%99%EA%B3%BC_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%96%91%EC%8B%9D.hwp)
+
+
+[게임챌린지](http://k-game.org/sub2_1.asp)
