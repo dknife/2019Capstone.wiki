@@ -17,5 +17,8 @@
 
 [[발표내용 요약|Capstone_20190907]]
 
+### 팀별 과제 진행 상황 발표 2 (2019.10.04)
+
+[[논문 양식 서론 발표|Capstone_20191004]]
 
 [Link](https://drive.google.com/drive/folders/1OpgvmVzhGeH1t9RL-BYH_MPCnW0c8oD0?usp=sharing)
