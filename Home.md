@@ -9,7 +9,7 @@
 ### 숙제 2
 
 자신의 팀이 수행하고 있는 연구를 정리하여 보여주는 1페이지 Panel을 제작하기 위해 [포스터양식 2]를 작성하여 
-ymkang at tu. ac. kr 혹은 young.min.kang at gmail. com 으로 보낸다.
+ymkang at tu. ac. kr 혹은 young.min.kang at gmail. com 으로 보낸다. 기한: 2019년 10월 21일(월) 12:00시(정오)
 
 
 --------------------------------
