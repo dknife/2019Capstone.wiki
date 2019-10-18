@@ -27,7 +27,7 @@
 
 [포스터양식 1](https://github.com/dknife/2019Capstone/blob/master/GGC/포스터양식_1.pptx)
 
-[포스터양식 2](https://github.com/dknife/2019Capstone/raw/master/GGC/포스터양식_1.gif)
+[포스터양식 2](https://github.com/dknife/2019Capstone/raw/master/GGC/패널양식.hwp)
 
 
 ### 논문
