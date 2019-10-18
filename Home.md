@@ -6,6 +6,12 @@
 
 자신의 팀이 수행하고 있는 연구/프로젝트를 설명하는 논문 양식의 문서를 만든다. (1. 서론 / 2. 기존 연구 두 절을 작성해 온다.)
 
+### 숙제 2
+
+자신의 팀이 수행하고 있는 연구를 정리하여 보여주는 1페이지 Panel을 제작하기 위해 [포스터양식 2]를 작성하여 
+ymkang at tu. ac. kr 혹은 young.min.kang at gmail. com 으로 보낸다.
+
+
 --------------------------------
 
 [논문양식](https://github.com/dknife/2019Capstone/raw/master/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%96%91%EC%8B%9D/%EA%B2%8C%EC%9E%84%EA%B3%B5%ED%95%99%EA%B3%BC_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%96%91%EC%8B%9D.hwp)
