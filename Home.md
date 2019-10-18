@@ -22,3 +22,16 @@
 [[논문 양식 서론 발표|Capstone_20191004]]
 
 [Link](https://drive.google.com/drive/folders/1OpgvmVzhGeH1t9RL-BYH_MPCnW0c8oD0?usp=sharing)
+
+### 포스터 
+
+[포스터양식 1] (https://github.com/dknife/2019Capstone/blob/master/GGC/포스터양식_1.pptx)
+
+[포스터양식 2] (https://github.com/dknife/2019Capstone/raw/master/GGC/포스터양식_1.gif)
+
+
+### 논문
+
+[논문 작성 예시 - 수정전](https://github.com/dknife/2019Capstone/raw/master/졸업논문_서론/COC졸업논문org.pdf)
+
+[논문 작성 예시 - 수정후](https://github.com/dknife/2019Capstone/raw/master/졸업논문_서론/수정/COC졸업논문.pdf)
