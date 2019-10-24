@@ -44,7 +44,7 @@ ymkang at tu. ac. kr 혹은 young.min.kang at gmail. com 으로 보낸다. 기�
 
 ### 포스터 
 
-[전체 팀 작품]
+[전체 팀 작품](https://github.com/dknife/2019Capstone/raw/master/GGC/%ED%8F%AC%EC%8A%A4%ED%84%B0_GCC%EC%9A%A9%EC%9E%91%EC%97%85/GGC_%EB%B0%9C%ED%91%9C%ED%8F%AC%EC%8A%A4%ED%84%B0_%EC%A0%84%EC%B2%B4.pdf)
 
 ### SW융합작품전시회 안내
 
