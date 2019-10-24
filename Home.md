@@ -41,3 +41,11 @@ ymkang at tu. ac. kr 혹은 young.min.kang at gmail. com 으로 보낸다. 기�
 [논문 작성 예시 - 수정전](https://github.com/dknife/2019Capstone/raw/master/졸업논문_서론/COC졸업논문org.pdf)
 
 [논문 작성 예시 - 수정후](https://github.com/dknife/2019Capstone/raw/master/졸업논문_서론/수정/COC졸업논문.pdf)
+
+### 포스터 
+
+[전체 팀 작품]
+
+### SW융합작품전시회 안내
+
+[안내문]
