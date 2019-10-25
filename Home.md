@@ -50,4 +50,8 @@ ymkang at tu. ac. kr 혹은 young.min.kang at gmail. com 으로 보낸다. 기�
 
 [안내문](https://github.com/dknife/2019Capstone/raw/master/SW%EC%9C%B5%ED%95%A9%EC%9E%91%ED%92%88%EC%A0%84%EC%8B%9C%ED%9A%8C/SW%EC%9C%B5%ED%95%A9%20%EC%9E%91%ED%92%88%20%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C%20%EB%B0%8F%20%EC%A0%84%EC%8B%9C%ED%9A%8C%20%EA%B0%9C%EC%B5%9C%EC%95%88(20191022).hwp)
 
+### 논문 샘플
+
 [논문샘플 1](https://github.com/dknife/2019Capstone/raw/master/%EB%85%BC%EB%AC%B8%EC%83%98%ED%94%8C/%EB%A9%80%ED%8B%B0%ED%95%99%ED%9A%8C%ED%95%99%EC%88%A0%EB%B0%9C%ED%91%9C%EB%8C%80%ED%9A%8C%20%EB%85%BC%EB%AC%B8%EC%B4%88%EC%95%88%20-%20%EA%B9%80%ED%98%84%EC%B2%A0%2C%EA%B9%80%ED%98%84%ED%98%B8_%EA%B0%95%EC%98%81%EB%AF%BC%EC%88%98%EC%A0%95.hwp)
+
+[논문샘플 2](https://github.com/dknife/2019Capstone/raw/master/%EB%85%BC%EB%AC%B8%EC%83%98%ED%94%8C/%EC%88%98%ED%8F%89%EC%84%A0%EC%9D%98%EA%B7%B9.hwp)
