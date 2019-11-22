@@ -66,8 +66,6 @@ SW 작품 발표회 준비 - 안내문의 양식을 채워서 온다.
 
 [스타일링 어시스턴트](https://github.com/dknife/2019Capstone/raw/master/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EC%84%9C%EB%A1%A0/%EC%88%98%EC%A0%95/2%EC%B0%A8%EC%88%98%EC%A0%95/%EC%9D%B4%EC%8A%B9%ED%98%9C.hwp)
 
-[가메 - 플랫폼]
-(https://github.com/dknife/2019Capstone/raw/master/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EC%84%9C%EB%A1%A0/%EC%88%98%EC%A0%95/2%EC%B0%A8%EC%88%98%EC%A0%95/%EA%B0%80%EB%A9%94%EA%B2%8C%EC%9E%84.hwp)
+[가메 - 플랫폼](https://github.com/dknife/2019Capstone/raw/master/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EC%84%9C%EB%A1%A0/%EC%88%98%EC%A0%95/2%EC%B0%A8%EC%88%98%EC%A0%95/%EA%B0%80%EB%A9%94%EA%B2%8C%EC%9E%84.hwp)
 
-[SNG - 카드 전략]
-(https://github.com/dknife/2019Capstone/raw/master/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EC%84%9C%EB%A1%A0/%EC%88%98%EC%A0%95/2%EC%B0%A8%EC%88%98%EC%A0%95/COC%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8.hwp)
+[SNG - 카드 전략](https://github.com/dknife/2019Capstone/raw/master/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EC%84%9C%EB%A1%A0/%EC%88%98%EC%A0%95/2%EC%B0%A8%EC%88%98%EC%A0%95/COC%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8.hwp)
