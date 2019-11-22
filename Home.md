@@ -18,6 +18,10 @@ ymkang at tu. ac. kr 혹은 young.min.kang at gmail. com 으로 보낸다. 기�
 
 SW 작품 발표회 준비 - 안내문의 양식을 채워서 온다.
 
+### 숙제 4
+
+각 팀의 논문을 지도교수 지도를 받아 1차 완성을 한다 (11월 29일 제출) 
+
 --------------------------------
 
 [논문양식](https://github.com/dknife/2019Capstone/raw/master/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%96%91%EC%8B%9D/%EA%B2%8C%EC%9E%84%EA%B3%B5%ED%95%99%EA%B3%BC_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%96%91%EC%8B%9D.hwp)
