@@ -4,9 +4,8 @@
 
 ### 최종 결과
 
-[2020학년도 졸업논문](https://github.com/dknife/2019-/raw/master/%EB%85%BC%EB%AC%B8_%EC%99%84%EC%84%B1%EB%8B%A8%EA%B3%84/%EA%B2%8C%EC%9E%84%EA%B3%B5%ED%95%99%EA%B3%BC_2020_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%A7%80_%ED%95%A9%EB%B3%B8.pdf)
+[2020학년도 졸업논문 전체 논문집 PDF 파일](https://github.com/dknife/2019-/raw/master/%EB%85%BC%EB%AC%B8_%EC%99%84%EC%84%B1%EB%8B%A8%EA%B3%84/%EA%B2%8C%EC%9E%84%EA%B3%B5%ED%95%99%EA%B3%BC_2020_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%A7%80_%ED%95%A9%EB%B3%B8.pdf)
 
-[별쇄 - 구재승](https://github.com/dknife/2019-/raw/master/%EB%85%BC%EB%AC%B8_%EC%99%84%EC%84%B1%EB%8B%A8%EA%B3%84/%EA%B2%8C%EC%9E%84%EA%B3%B5%ED%95%99%EA%B3%BC_2020_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%A7%80_%EA%B5%AC%EC%9E%AC%EC%8A%B9.pdf)
 
 [별쇄 - 김경민, 배영은, 이정주](https://github.com/dknife/2019-/raw/master/%EB%85%BC%EB%AC%B8_%EC%99%84%EC%84%B1%EB%8B%A8%EA%B3%84/%EA%B2%8C%EC%9E%84%EA%B3%B5%ED%95%99%EA%B3%BC_2020_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%A7%80_%EA%B9%80%EA%B2%BD%EB%AF%BC%EB%B0%B0%EC%98%81%EC%9D%80%EC%9D%B4%EC%A0%95%EC%A3%BC.pdf)
 
@@ -26,7 +25,10 @@
 
 [별쇄 - 조명석, 정용민, 송희준, 최효원, 김동현](https://github.com/dknife/2019-/raw/master/%EB%85%BC%EB%AC%B8_%EC%99%84%EC%84%B1%EB%8B%A8%EA%B3%84/%EA%B2%8C%EC%9E%84%EA%B3%B5%ED%95%99%EA%B3%BC_2020_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%A7%80_%EC%A1%B0%EB%AA%85%EC%84%9D%EC%A0%95%EC%9A%A9%EB%AF%BC%EC%86%A1%ED%9D%AC%EC%A4%80%EC%B5%9C%ED%9A%A8%EC%9B%90%EA%B9%80%EB%8F%99%ED%98%84.pdf)
 
+[별쇄 - 구재승](https://github.com/dknife/2019-/raw/master/%EB%85%BC%EB%AC%B8_%EC%99%84%EC%84%B1%EB%8B%A8%EA%B3%84/%EA%B2%8C%EC%9E%84%EA%B3%B5%ED%95%99%EA%B3%BC_2020_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%A7%80_%EA%B5%AC%EC%9E%AC%EC%8A%B9.pdf)
+
 [별쇄 - 이정림](https://github.com/dknife/2019-/raw/master/%EB%85%BC%EB%AC%B8_%EC%99%84%EC%84%B1%EB%8B%A8%EA%B3%84/%EA%B2%8C%EC%9E%84%EA%B3%B5%ED%95%99%EA%B3%BC_2020_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%A7%80_%EC%9D%B4%EC%A0%95%EB%A6%BC.pdf)
+
 
 ### 숙제 1
 
