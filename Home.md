@@ -2,8 +2,10 @@
 
 2019 종합설계
 
+### 최종 결과
 
-[교육과정 개편을 위한 재학생 설문조사](https://forms.gle/aD5cQGXsF32sWtte6)
+[2020학년도 졸업논문](https://github.com/dknife/2019-/blob/master/%EB%85%BC%EB%AC%B8_%EC%99%84%EC%84%B1%EB%8B%A8%EA%B3%84/%EA%B2%8C%EC%9E%84%EA%B3%B5%ED%95%99%EA%B3%BC_2020_%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8%EC%A7%80_%ED%95%A9%EB%B3%B8.pdf)
+
 
 ### 숙제 1
 
